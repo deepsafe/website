@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="335px" height="335px" viewBox="0 0 335 335" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 2 Copy 11</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="81.8498775%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#B7B2FF" offset="100%"></stop>
+        </linearGradient>
+        <rect id="path-2" x="0" y="0" width="335" height="335"></rect>
+        <linearGradient x1="50%" y1="0%" x2="52.8500315%" y2="50%" id="linearGradient-4">
+            <stop stop-color="#B7B2FF" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" offset="100%"></stop>
+        </linearGradient>
+        <polygon id="path-5" points="155.640449 22.9743757 36.2664215 22.9743757 36.2664215 302.486166 167.5 319.099725 248.328734 276.160027 294.100969 182.357382 294.100969 84 262.97742 60.4993611"></polygon>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#6840C0" offset="0%"></stop>
+            <stop stop-color="#371E8C" offset="100%"></stop>
+        </linearGradient>
+        <path d="M167.5,0 C260.007696,-2.84217094e-14 335,74.9923044 335,167.5 C335,260.007696 260.007696,335 167.5,335 L-148.541722,335 C-161.914503,335 -166.763797,333.607616 -171.652686,330.993009 C-176.541574,328.378403 -180.378403,324.541574 -182.993009,319.652686 C-185.568592,314.836765 -186.958164,310.059267 -186.99907,297.134835 L-187,38.458278 C-187,25.0854969 -185.607616,20.2362033 -182.993009,15.3473144 C-180.378403,10.4584256 -176.541574,6.62159695 -171.652686,4.00699056 C-166.836765,1.43140814 -162.059267,0.041835977 -149.134835,0.000929964975 L167.5,0 Z M162.151992,39.1012267 C160.273329,39.1012267 158.40943,39.2810815 156.560294,39.6407912 C154.711158,40.0005008 152.889144,40.4515214 151.094252,40.9938529 C148.040053,42.0466953 143.842246,43.5197755 138.50083,45.4130934 C133.159415,47.3064113 127.267653,49.4210889 120.825545,51.7571264 C114.383437,54.0931638 107.940985,56.4731274 101.498191,58.897017 C95.0553958,61.3209066 89.1619174,63.568746 83.8177554,65.6405352 C78.4735935,67.7123245 74.2723529,69.3645677 71.2140338,70.597265 C65.6769244,72.8496008 61.4495914,75.5308211 58.5320346,78.6409261 C55.6144779,81.751031 54.1556995,86.7565291 54.1556995,93.6574203 L54.1556995,193.678146 C54.1556995,205.630191 55.8946292,216.016115 59.3724887,224.835919 C62.8503482,233.655723 68.4392993,241.856065 76.1393421,249.436946 C83.8393848,257.017827 94.0467136,264.838053 106.761328,272.897624 C119.475943,280.957196 135.026747,290.245659 153.413741,300.763016 C155.086409,301.648455 156.694876,302.292128 158.239142,302.694034 C159.783408,303.095941 161.087691,303.296894 162.151992,303.296894 C163.216292,303.296894 164.520919,303.095941 166.065871,302.694034 C167.610823,302.292128 169.218947,301.648455 170.890242,300.763016 C189.709822,290.854399 205.476577,281.914231 218.190505,273.942512 C230.904433,265.970792 241.068846,258.085888 248.683745,250.287798 C256.298644,242.489708 261.779448,234.093254 265.126158,225.098438 C268.472869,216.103622 270.146224,205.630191 270.146224,193.678146 L270.146224,93.6574203 C270.146224,86.7565291 268.709418,81.7728211 265.835807,78.7062964 C262.962195,75.6397717 258.714263,72.9367612 253.092009,70.597265 C250.03369,69.2760238 245.832106,67.6016446 240.487258,65.5741273 C235.142409,63.54661 229.248587,61.3426967 222.805793,58.9623873 C216.362998,56.5820779 209.920546,54.2021144 203.478438,51.8224967 C197.03633,49.442879 191.165854,47.3064113 185.867011,45.4130934 C180.568167,43.5197755 176.391646,42.0466953 173.337447,40.9938529 C171.543929,40.4515214 169.700629,40.0005008 167.807547,39.6407912 C165.914466,39.2810815 164.02928,39.1012267 162.151992,39.1012267 Z" id="path-7"></path>
+        <filter x="-0.8%" y="-1.2%" width="101.5%" height="102.4%" filterUnits="objectBoundingBox" id="filter-8">
+            <feGaussianBlur stdDeviation="3.5" in="SourceAlpha" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="0" dy="1" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.149617778   0 0 0 0 0.00160438157   0 0 0 0 0.492385643  0 0 0 1 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="23.2657003%" y1="2.91433544e-13%" x2="23.2657003%" y2="100%" id="linearGradient-9">
+            <stop stop-color="#7464A1" offset="0%"></stop>
+            <stop stop-color="#EBEAFF" offset="46.4109886%"></stop>
+            <stop stop-color="#D0C5E9" offset="100%"></stop>
+        </linearGradient>
+        <path d="M132.868437,222.311523 L192.417986,222.311523 C201.336905,222.311523 207.102671,217.446659 207.102671,208.97819 C207.102671,200.509722 201.156725,195.644857 192.417986,195.644857 L149.354923,195.644857 L149.354923,169.15837 L190.436004,169.15837 C198.634203,169.15837 203.769338,164.653866 203.769338,156.996208 C203.769338,149.33855 198.454022,144.834046 190.436004,144.834046 L149.354923,144.834046 L149.354923,118.97819 L192.417986,118.97819 C201.156725,118.97819 207.102671,114.113325 207.102671,105.644857 C207.102671,97.1763883 201.336905,92.3115234 192.417986,92.3115234 L132.868437,92.3115234 C122.417986,92.3115234 116.29186,98.6178297 116.29186,109.608821 L116.29186,205.014226 C116.29186,216.005217 122.417986,222.311523 132.868437,222.311523 Z" id="path-10"></path>
+        <filter x="-3.6%" y="-2.9%" width="107.2%" height="105.0%" filterUnits="objectBoundingBox" id="filter-11">
+            <feOffset dx="0" dy="-2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feColorMatrix values="0 0 0 0 0.281532453   0 0 0 0 0.234571926   0 0 0 0 0.326681386  0 0 0 0.117651879 0" type="matrix" in="shadowOffsetOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feOffset dx="0" dy="-0.5" in="SourceAlpha" result="shadowOffsetOuter2"></feOffset>
+            <feGaussianBlur stdDeviation="1" in="shadowOffsetOuter2" result="shadowBlurOuter2"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.145457157   0 0 0 0 0   0 0 0 0 0.450803895  0 0 0 0.308156687 0" type="matrix" in="shadowBlurOuter2" result="shadowMatrixOuter2"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="shadowMatrixOuter2"></feMergeNode>
+            </feMerge>
+        </filter>
+        <filter x="-4.4%" y="-3.5%" width="108.8%" height="106.2%" filterUnits="objectBoundingBox" id="filter-12">
+            <feGaussianBlur stdDeviation="1.5" in="SourceAlpha" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="0" dy="-1" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.709884791   0 0 0 0 0.658052205   0 0 0 0 0.886775362  0 0 0 0.580747378 0" type="matrix" in="shadowInnerInner1" result="shadowMatrixInner1"></feColorMatrix>
+            <feGaussianBlur stdDeviation="1" in="SourceAlpha" result="shadowBlurInner2"></feGaussianBlur>
+            <feOffset dx="0" dy="1" in="shadowBlurInner2" result="shadowOffsetInner2"></feOffset>
+            <feComposite in="shadowOffsetInner2" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner2"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.232611518   0 0 0 0 0.163636265   0 0 0 0 0.442000679  0 0 0 1 0" type="matrix" in="shadowInnerInner2" result="shadowMatrixInner2"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixInner1"></feMergeNode>
+                <feMergeNode in="shadowMatrixInner2"></feMergeNode>
+            </feMerge>
+        </filter>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Artboard-Copy-15" transform="translate(-1209, -3281)">
+            <g id="Group-2-Copy-11" transform="translate(1209, 3281)">
+                <g id="Group-Copy-8">
+                    <mask id="mask-3" fill="white">
+                        <use xlink:href="#path-2"></use>
+                    </mask>
+                    <g id="Rectangle-Copy">
+                        <use fill="#000000" xlink:href="#path-2"></use>
+                        <use fill="url(#linearGradient-1)" xlink:href="#path-2"></use>
+                    </g>
+                    <g id="Path-5" mask="url(#mask-3)">
+                        <use fill="#FFFFFF" xlink:href="#path-5"></use>
+                        <use fill="url(#linearGradient-4)" xlink:href="#path-5"></use>
+                    </g>
+                    <g id="Combined-Shape" mask="url(#mask-3)">
+                        <use fill="#FFFFFF" fill-rule="evenodd" xlink:href="#path-7"></use>
+                        <use fill="url(#linearGradient-6)" fill-rule="evenodd" xlink:href="#path-7"></use>
+                        <use fill="black" fill-opacity="1" filter="url(#filter-8)" xlink:href="#path-7"></use>
+                    </g>
+                </g>
+                <g id="Path-Copy" fill-rule="nonzero">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-11)" xlink:href="#path-10"></use>
+                    <use fill="#FFFFFF" xlink:href="#path-10"></use>
+                    <use fill="#523B90" xlink:href="#path-10"></use>
+                    <use fill="url(#linearGradient-9)" xlink:href="#path-10"></use>
+                    <use fill="black" fill-opacity="1" filter="url(#filter-12)" xlink:href="#path-10"></use>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

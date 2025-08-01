@@ -1,0 +1,12 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none"
+    xmlns="http://www.w3.org/2000/svg">
+    <g style="mix-blend-mode:overlay">
+        <circle cx="64" cy="64" r="63" transform="rotate(-15 64 64)" fill="url(#paint0_radial_0_77)"/>
+    </g>
+    <defs>
+        <radialGradient id="paint0_radial_0_77" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(64 64) rotate(55.6906) scale(37.3645 55.8722)">
+            <stop stop-color="#caa4e4"/>
+            <stop offset="1" stop-color="#caa4e4" stop-opacity="0.01"/>
+        </radialGradient>
+    </defs>
+</svg>
