@@ -5,7 +5,7 @@ mode.value = 'dark';
 
 <template>
   <div class="w-full min-h-screen overflow-hidden">
-    <LayoutHeader />
+    <!-- <LayoutHeader /> -->
 
     <div class="w-full">
       <slot />

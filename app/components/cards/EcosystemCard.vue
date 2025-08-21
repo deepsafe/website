@@ -17,25 +17,86 @@ const toPage = () => {
 
 <template>
   <div
-    class="w-full bg-[#1C1C1C] rounded-[20px] p-5 cursor-pointer flex flex-col items-center gap-4"
+    class="card"
     @click="toPage"
   >
-    <div
-      class="overflow-hidden md:w-[88px] md:h-[88px] w-[44px] h-[44px] rounded-full"
-    >
-      <div class="bg-black w-full h-full">
-        <img
-          :src="ecosystem.img"
-          :alt="ecosystem.label"
-          class="object-fill block w-full h-full"
-          lazy
-        >
-      </div>
+    <div class="card-image-wrapper">
+      <img
+        :src="ecosystem.img"
+        :alt="ecosystem.label"
+        class="card-image"
+        lazy
+      >
     </div>
-    <div class="flex flex-col justify-center">
-      <div class="text-base font-normal leading-4">
+    <div class="card-label-wrapper">
+      <div class="card-label">
         {{ ecosystem.label }}
       </div>
     </div>
+    <div class="card-description-wrapper">
+      <span class="card-description">{{ ecosystem.des }}</span>
+    </div>
   </div>
 </template>
+
+<style scoped>
+.card {
+  position: relative;
+  display: flex;
+  height: 200px;
+  width: 192px !important;
+  cursor: pointer;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 1rem;
+  border: 0.5px solid #c1c1ff;
+  background-color: rgba(204, 206, 239, 0.1);
+  padding: 1.5rem 1.5rem 4rem;
+  backdrop-filter: blur(50px);
+}
+
+.card-image-wrapper {
+  height: 5rem;
+  width: 5rem;
+  overflow: hidden;
+  border-radius: 9999px;
+}
+
+.card-image {
+  display: block;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.card-label-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-label {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+  color: white;
+}
+
+.card-description-wrapper {
+  position: absolute;
+  bottom: 1rem;
+  border-radius: 20px;
+  background-color: rgba(204, 206, 239, 0.4);
+  padding: 0 1.5rem;
+  backdrop-filter: blur(50px);
+}
+
+.card-description {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1rem;
+  opacity: 0.5;
+}
+</style>

@@ -49,7 +49,7 @@ export default <Partial<Config>>{
         video: '16 / 9',
       },
       fontFamily: {
-        sans: ['DM Sans'],
+        sans: ['Poppins'],
       },
 
     },
